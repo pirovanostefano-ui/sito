@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Elisoccorso - Fotografia Aeronautica - Stefano Pirovano</title>
+    <script>
+        (function() {
+            try {
+                if (window.self !== window.top) document.documentElement.classList.add('in-preview-frame');
+            } catch (e) { document.documentElement.classList.add('in-preview-frame'); }
+            try {
+                if (localStorage.getItem('sp-news') === 'off') document.documentElement.classList.add('news-hidden');
+            } catch (e) {}
+            try {
+                const savedTheme = localStorage.getItem('sp-theme');
+                if (savedTheme === 'dark' || savedTheme === 'light') {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="ambient-glow glow-amber"></div>
+    <div class="ambient-glow glow-sky"></div>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand" aria-label="Stefano Pirovano">
+                <img src="assets/logo.png" alt="Logo Stefano Pirovano" class="brand-logo">
+            </a>
+
+            <div class="header-controls">
+                <nav class="site-nav" id="siteNav">
+                    <a href="index.html#foto-in-viaggio" class="">Foto in Viaggio</a>
+                    <a href="index.html#diari-di-viaggio" class="">Diari di Viaggio</a>
+                    <a href="index.html#fotografia-aeronautica" class="active">Fotografia Aeronautica</a>
+                    <a href="index.html#video" class="">Video</a>
+                    <a href="index.html#chi-sono" class="">Chi Sono</a>
+                </nav>
+
+                
+
+                
+
+                <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Cambia tema chiaro o scuro" title="Passa a layout scuro">
+                    <span class="theme-icon" id="themeIcon" aria-hidden="true">&#9790;</span>
+                    <span class="theme-label" id="themeLabel">Scuro</span>
+                </button>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        
+<div class="page-head">
+    <div class="area-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="fotografia-aeronautica.html">Fotografia Aeronautica</a>
+        <span>/</span>
+        <span>Elisoccorso</span>
+    </div>
+    
+</div>
+
+
+
+
+<section class="album-block" id="fotogallery-elisoccorso">
+    <div class="album-header">
+        <div>
+            <span class="pill-tag pill-sky">Missioni HEMS, elisuperfici alpine e soccorso sanitario</span>
+            <h2>Fotogallery Elisoccorso</h2>
+            <p class="album-meta">Tutte le foto sono organizzate per sezione: usa i pulsanti per vederne una sola. Clicca su un'immagine per aprirla a piena risoluzione.</p>
+        </div>
+        <div class="album-header-side">
+            <span class="album-count-pill" id="gallery-count" data-total="74">74 foto</span>
+            <a href="fotografia-aeronautica.html" class="album-home-btn">Pagina principale</a>
+        </div>
+    </div>
+
+    <div class="area-switch-bar gallery-tabs" role="tablist" aria-label="Sezioni fotogallery Elisoccorso">
+        <button type="button" role="tab" class="area-chip gallery-tab active" data-tab="tutte" data-count="74" aria-selected="true">Tutte</button>
+        
+        <button type="button" role="tab" class="area-chip gallery-tab" data-tab="ems-airzermatt" data-count="11" aria-selected="false">Ems Airzermatt</button>
+        
+        <button type="button" role="tab" class="area-chip gallery-tab" data-tab="ems-aiutalpin" data-count="4" aria-selected="false">Ems Aiutalpin</button>
+        
+        <button type="button" role="tab" class="area-chip gallery-tab" data-tab="ems-bg-bs-so" data-count="4" aria-selected="false">Ems Bg Bs So</button>
+        
+        <button type="button" role="tab" class="area-chip gallery-tab" data-tab="ems-milano" data-count="39" aria-selected="false">Ems Milano</button>
+        
+        <button type="button" role="tab" class="area-chip gallery-tab" data-tab="ems-rega" data-count="2" aria-selected="false">Ems Rega</button>
+        
+        <button type="button" role="tab" class="area-chip gallery-tab" data-tab="ems-suem" data-count="4" aria-selected="false">Ems Suem</button>
+        
+        <button type="button" role="tab" class="area-chip gallery-tab" data-tab="ems-trento" data-count="10" aria-selected="false">Ems Trento</button>
+        
+    </div>
+
+    
+    <div class="gallery-panel" id="panel-ems-airzermatt" role="tabpanel">
+        <div class="gallery-panel-head">
+            <h3>Ems Airzermatt</h3>
+            <span class="gallery-panel-count">11 foto</span>
+        </div>
+        <div class="media-grid photo-only-grid">
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_001_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_001_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_001_thumb.webp" alt="Ems Airzermatt 001" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_002_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_002_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_002_thumb.webp" alt="Ems Airzermatt 002" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_003_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_003_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_003_thumb.webp" alt="Ems Airzermatt 003" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_004_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_004_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_004_thumb.webp" alt="Ems Airzermatt 004" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_005_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_005_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_005_thumb.webp" alt="Ems Airzermatt 005" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_006_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_006_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_006_thumb.webp" alt="Ems Airzermatt 006" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_007_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_007_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_007_thumb.webp" alt="Ems Airzermatt 007" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_008_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_008_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_008_thumb.webp" alt="Ems Airzermatt 008" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_009_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_009_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_009_thumb.webp" alt="Ems Airzermatt 009" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_010_copertina_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_010_copertina_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_010_copertina_thumb.webp" alt="Ems Airzermatt 010 Copertina" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_011_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_011_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AirZermatt_EMS_AirZermatt_011_thumb.webp" alt="Ems Airzermatt 011" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+        </div>
+    </div>
+    
+    <div class="gallery-panel" id="panel-ems-aiutalpin" role="tabpanel">
+        <div class="gallery-panel-head">
+            <h3>Ems Aiutalpin</h3>
+            <span class="gallery-panel-count">4 foto</span>
+        </div>
+        <div class="media-grid photo-only-grid">
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_001_copertina_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_001_copertina_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_001_copertina_thumb.webp" alt="Ems Aiutalpin 001 Copertina" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_002_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_002_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_002_thumb.webp" alt="Ems Aiutalpin 002" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_003_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_003_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_003_thumb.webp" alt="Ems Aiutalpin 003" loading="lazy" width="680" height="454">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_004_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_004_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_AiutAlpin_EMS_AiutAlpin_004_thumb.webp" alt="Ems Aiutalpin 004" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+        </div>
+    </div>
+    
+    <div class="gallery-panel" id="panel-ems-bg-bs-so" role="tabpanel">
+        <div class="gallery-panel-head">
+            <h3>Ems Bg Bs So</h3>
+            <span class="gallery-panel-count">4 foto</span>
+        </div>
+        <div class="media-grid photo-only-grid">
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_001_copertina_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_001_copertina_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_001_copertina_thumb.webp" alt="Ems Bergamo 001 Copertina" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_002_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_002_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_002_thumb.webp" alt="Ems Bergamo 002" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_003_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_003_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Bergamo_003_thumb.webp" alt="Ems Bergamo 003" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Sondrio_001_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Sondrio_001_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_BG_BS_SO_EMS_Sondrio_001_thumb.webp" alt="Ems Sondrio 001" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+        </div>
+    </div>
+    
+    <div class="gallery-panel" id="panel-ems-milano" role="tabpanel">
+        <div class="gallery-panel-head">
+            <h3>Ems Milano</h3>
+            <span class="gallery-panel-count">39 foto</span>
+        </div>
+        <div class="media-grid photo-only-grid">
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_001_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_001_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_001_thumb.webp" alt="Ems Milano 001" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_002_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_002_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_002_thumb.webp" alt="Ems Milano 002" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_003_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_003_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_003_thumb.webp" alt="Ems Milano 003" loading="lazy" width="680" height="454">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_004_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_004_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_004_thumb.webp" alt="Ems Milano 004" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_005_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_005_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_005_thumb.webp" alt="Ems Milano 005" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_006_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_006_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_006_thumb.webp" alt="Ems Milano 006" loading="lazy" width="680" height="454">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_007_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_007_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_007_thumb.webp" alt="Ems Milano 007" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_008_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_008_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_008_thumb.webp" alt="Ems Milano 008" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_009_copertina_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_009_copertina_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_009_copertina_thumb.webp" alt="Ems Milano 009 Copertina" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_010_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_010_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_010_thumb.webp" alt="Ems Milano 010" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_011_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_011_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_011_thumb.webp" alt="Ems Milano 011" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_012_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_012_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_012_thumb.webp" alt="Ems Milano 012" loading="lazy" width="680" height="510">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_013_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_013_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_013_thumb.webp" alt="Ems Milano 013" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_014_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_014_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_014_thumb.webp" alt="Ems Milano 014" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_015_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_015_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_015_thumb.webp" alt="Ems Milano 015" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_016_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_016_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_016_thumb.webp" alt="Ems Milano 016" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_017_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_017_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_017_thumb.webp" alt="Ems Milano 017" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_018_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_018_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_018_thumb.webp" alt="Ems Milano 018" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_019_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_019_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_019_thumb.webp" alt="Ems Milano 019" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_020_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_020_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_020_thumb.webp" alt="Ems Milano 020" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_021_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_021_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_021_thumb.webp" alt="Ems Milano 021" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_022_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_022_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_022_thumb.webp" alt="Ems Milano 022" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_023_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_023_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_023_thumb.webp" alt="Ems Milano 023" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_024_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_024_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_024_thumb.webp" alt="Ems Milano 024" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_025_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_025_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_025_thumb.webp" alt="Ems Milano 025" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_026_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_026_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_026_thumb.webp" alt="Ems Milano 026" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_027_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_027_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_027_thumb.webp" alt="Ems Milano 027" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_028_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_028_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_028_thumb.webp" alt="Ems Milano 028" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_029_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_029_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_029_thumb.webp" alt="Ems Milano 029" loading="lazy" width="680" height="331">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_030_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_030_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_030_thumb.webp" alt="Ems Milano 030" loading="lazy" width="680" height="331">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_031_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_031_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_031_thumb.webp" alt="Ems Milano 031" loading="lazy" width="680" height="509">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_032_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_032_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_032_thumb.webp" alt="Ems Milano 032" loading="lazy" width="680" height="509">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_033_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_033_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_033_thumb.webp" alt="Ems Milano 033" loading="lazy" width="680" height="509">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_034_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_034_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_034_thumb.webp" alt="Ems Milano 034" loading="lazy" width="680" height="509">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_035_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_035_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_035_thumb.webp" alt="Ems Milano 035" loading="lazy" width="680" height="510">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_036_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_036_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_036_thumb.webp" alt="Ems Milano 036" loading="lazy" width="680" height="510">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_037_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_037_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_037_thumb.webp" alt="Ems Milano 037" loading="lazy" width="680" height="510">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_038_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_038_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_038_thumb.webp" alt="Ems Milano 038" loading="lazy" width="680" height="510">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_039_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_039_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Milano_EMS_Milano_039_thumb.webp" alt="Ems Milano 039" loading="lazy" width="680" height="510">
+                </div>
+            </article>
+            
+        </div>
+    </div>
+    
+    <div class="gallery-panel" id="panel-ems-rega" role="tabpanel">
+        <div class="gallery-panel-head">
+            <h3>Ems Rega</h3>
+            <span class="gallery-panel-count">2 foto</span>
+        </div>
+        <div class="media-grid photo-only-grid">
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Rega_EMS_REGA_001_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Rega_EMS_REGA_001_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Rega_EMS_REGA_001_thumb.webp" alt="Ems Rega 001" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Rega_EMS_REGA_002_copertina_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Rega_EMS_REGA_002_copertina_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Rega_EMS_REGA_002_copertina_thumb.webp" alt="Ems Rega 002 Copertina" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+        </div>
+    </div>
+    
+    <div class="gallery-panel" id="panel-ems-suem" role="tabpanel">
+        <div class="gallery-panel-head">
+            <h3>Ems Suem</h3>
+            <span class="gallery-panel-count">4 foto</span>
+        </div>
+        <div class="media-grid photo-only-grid">
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_001_copertina_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_001_copertina_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_001_copertina_thumb.webp" alt="Ems Suem 001 Copertina" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_002_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_002_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_002_thumb.webp" alt="Ems Suem 002" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_003_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_003_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_003_thumb.webp" alt="Ems Suem 003" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_004_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_004_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Suem_EMS_SUEM_004_thumb.webp" alt="Ems Suem 004" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+        </div>
+    </div>
+    
+    <div class="gallery-panel" id="panel-ems-trento" role="tabpanel">
+        <div class="gallery-panel-head">
+            <h3>Ems Trento</h3>
+            <span class="gallery-panel-count">10 foto</span>
+        </div>
+        <div class="media-grid photo-only-grid">
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_001_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_001_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_001_thumb.webp" alt="Ems Vvff Trento 001" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_002_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_002_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_002_thumb.webp" alt="Ems Vvff Trento 002" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_003_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_003_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_003_thumb.webp" alt="Ems Vvff Trento 003" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_004_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_004_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_004_thumb.webp" alt="Ems Vvff Trento 004" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_005_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_005_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_005_thumb.webp" alt="Ems Vvff Trento 005" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_006_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_006_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_006_thumb.webp" alt="Ems Vvff Trento 006" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_007_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_007_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_007_thumb.webp" alt="Ems Vvff Trento 007" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_008_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_008_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_008_thumb.webp" alt="Ems Vvff Trento 008" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_009_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_009_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_009_thumb.webp" alt="Ems Vvff Trento 009" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+            
+            <article class="media-card photo-only-card" data-lightbox-full="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_010_copertina_full.webp" data-lightbox-caption="" onclick="apriLightbox('assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_010_copertina_full.webp', '', this)">
+                <div class="media-thumb">
+                    <img src="assets/images/003_Elisoccorso_EMS_Trento_EMS_VVFF_Trento_010_copertina_thumb.webp" alt="Ems Vvff Trento 010 Copertina" loading="lazy" width="680" height="453">
+                </div>
+            </article>
+            
+        </div>
+    </div>
+    
+</section>
+<script>
+(function () {
+    var tabs = document.querySelectorAll('.gallery-tab');
+    var panels = document.querySelectorAll('.gallery-panel');
+    var counter = document.getElementById('gallery-count');
+    var heads = document.querySelectorAll('.gallery-panel-head');
+    if (!tabs.length) return;
+    function mostra(id) {
+        var found = false;
+        tabs.forEach(function (t) { if (t.dataset.tab === id) found = true; });
+        if (!found) id = 'tutte';
+        var tutte = (id === 'tutte');
+        tabs.forEach(function (t) {
+            var on = t.dataset.tab === id;
+            t.classList.toggle('active', on);
+            t.setAttribute('aria-selected', on ? 'true' : 'false');
+            if (on && counter) counter.textContent = t.dataset.count + ' foto';
+        });
+        panels.forEach(function (p) { p.hidden = !tutte && (p.id !== 'panel-' + id); });
+        heads.forEach(function (h) { h.hidden = !tutte; });
+    }
+    tabs.forEach(function (t) {
+        t.addEventListener('click', function () {
+            mostra(t.dataset.tab);
+            try { history.replaceState(null, '', t.dataset.tab === 'tutte' ? location.pathname : '#' + t.dataset.tab); } catch (e) {}
+        });
+    });
+    mostra(location.hash ? location.hash.slice(1) : 'tutte');
+})();
+</script>
+
+
+
+<nav class="area-switch-bar area-switch-bottom" aria-label="Categorie Fotografia Aeronautica">
+    <a href="fotografia-aeronautica.html" class="area-chip">&larr; Tutte le categorie</a>
+    
+    <a href="aeronautica-aviazione-militare.html" class="area-chip ">Aviazione Militare</a>
+    
+    <a href="aeronautica-elisoccorso.html" class="area-chip active">Elisoccorso</a>
+    
+    <a href="aeronautica-elicotteri-civili.html" class="area-chip ">Elicotteri Civili</a>
+    
+</nav>
+
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Stefano Pirovano &mdash; Tutti i diritti riservati.</p>
+            
+            <a href="mailto:pirovano.stefano@gmail.com" class="footer-link">pirovano.stefano@gmail.com</a>
+            
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" onclick="chiudiLightbox(event)">
+        <button class="lightbox-close" onclick="chiudiLightbox(event)" aria-label="Chiudi">&times;</button>
+        <button id="lightboxPrev" class="lightbox-nav lightbox-prev" onclick="navigaLightbox(-1, event)" aria-label="Foto precedente">&lsaquo;</button>
+        <div class="lightbox-inner">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+        <button id="lightboxNext" class="lightbox-nav lightbox-next" onclick="navigaLightbox(1, event)" aria-label="Foto successiva">&rsaquo;</button>
+    </div>
+
+    <script>
+        (function() {
+            const themeBtn = document.getElementById('themeToggle');
+            const themeIcon = document.getElementById('themeIcon');
+            const themeLabel = document.getElementById('themeLabel');
+
+            function aggiornaUITheme(theme) {
+                const isDark = theme === 'dark';
+                if (themeIcon) themeIcon.innerHTML = isDark ? '&#9728;' : '&#9790;';
+                if (themeLabel) themeLabel.textContent = isDark ? 'Chiaro' : 'Scuro';
+                if (themeBtn) {
+                    themeBtn.setAttribute('title', isDark ? 'Passa a layout chiaro' : 'Passa a layout scuro');
+                    themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+                }
+            }
+
+            const currentTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            aggiornaUITheme(currentTheme);
+
+            if (themeBtn) {
+                themeBtn.addEventListener('click', () => {
+                    const nextTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                    document.documentElement.setAttribute('data-theme', nextTheme);
+                    try {
+                        localStorage.setItem('sp-theme', nextTheme);
+                    } catch (e) {}
+                    aggiornaUITheme(nextTheme);
+                    if (window.spInviaTemaAnteprima) window.spInviaTemaAnteprima(nextTheme);
+                });
+            }
+        })();
+
+        (function() {
+            const newsBtn = document.getElementById('newsToggle');
+            if (!newsBtn) return;
+            const root = document.documentElement;
+            function aggiornaUINews() {
+                const visibili = !root.classList.contains('news-hidden');
+                newsBtn.setAttribute('aria-pressed', visibili ? 'true' : 'false');
+                newsBtn.setAttribute('title', visibili ? 'Nascondi le news' : 'Mostra le news');
+            }
+            aggiornaUINews();
+            newsBtn.addEventListener('click', () => {
+                const nascoste = root.classList.toggle('news-hidden');
+                try { localStorage.setItem('sp-news', nascoste ? 'off' : 'on'); } catch (e) {}
+                aggiornaUINews();
+            });
+        })();
+
+        const navToggle = document.getElementById('navToggle');
+        const siteNav = document.getElementById('siteNav');
+        if (navToggle && siteNav) {
+            navToggle.addEventListener('click', () => {
+                const isOpen = siteNav.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', isOpen);
+            });
+            siteNav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    siteNav.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+
+        let galleryItems = [];
+        let currentIndex = -1;
+
+        function raccogliGalleriaCorrente(triggerEl) {
+            if (!triggerEl) return [];
+            const container = triggerEl.closest('.photo-only-grid, .media-grid, .album-block, .journal-stack');
+            const scope = container || document;
+            const cards = Array.from(scope.querySelectorAll('[data-lightbox-full]'));
+            if (cards.length > 0) {
+                return cards.map(el => ({
+                    full: el.getAttribute('data-lightbox-full') || '',
+                    caption: el.getAttribute('data-lightbox-caption') || ''
+                }));
+            }
+            return [];
+        }
+
+        function aggiornaFrecceLightbox() {
+            const prevBtn = document.getElementById('lightboxPrev');
+            const nextBtn = document.getElementById('lightboxNext');
+            const hasMultiple = galleryItems.length > 1 && currentIndex >= 0;
+            if (prevBtn) prevBtn.style.display = hasMultiple ? 'flex' : 'none';
+            if (nextBtn) nextBtn.style.display = hasMultiple ? 'flex' : 'none';
+        }
+
+        function mostraFotoLightbox(idx) {
+            if (!galleryItems.length) return;
+            currentIndex = (idx + galleryItems.length) % galleryItems.length;
+            const item = galleryItems[currentIndex];
+            const lbImg = document.getElementById('lightbox-img');
+            const lbCap = document.getElementById('lightbox-caption');
+            lbImg.src = item.full;
+            lbCap.textContent = item.caption || '';
+            lbCap.style.display = item.caption ? 'block' : 'none';
+            aggiornaFrecceLightbox();
+        }
+
+        function apriLightbox(src, caption, triggerEl) {
+            const items = raccogliGalleriaCorrente(triggerEl);
+            const foundIdx = items.findIndex(it => it.full === src);
+            if (items.length > 0 && foundIdx >= 0) {
+                galleryItems = items;
+                currentIndex = foundIdx;
+                mostraFotoLightbox(currentIndex);
+            } else {
+                galleryItems = [{ full: src, caption: caption || '' }];
+                currentIndex = 0;
+                mostraFotoLightbox(0);
+            }
+            document.getElementById('lightbox').classList.add('open');
+        }
+
+        function navigaLightbox(delta, event) {
+            if (event) event.stopPropagation();
+            if (galleryItems.length <= 1) return;
+            mostraFotoLightbox(currentIndex + delta);
+        }
+
+        function chiudiLightbox(e) {
+            if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+                document.getElementById('lightbox').classList.remove('open');
+                galleryItems = [];
+                currentIndex = -1;
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const lb = document.getElementById('lightbox');
+            if (!lb || !lb.classList.contains('open')) return;
+            if (e.key === 'Escape') {
+                lb.classList.remove('open');
+                galleryItems = [];
+                currentIndex = -1;
+            } else if (e.key === 'ArrowLeft') {
+                navigaLightbox(-1, e);
+            } else if (e.key === 'ArrowRight') {
+                navigaLightbox(1, e);
+            }
+        });
+    </script>
+    
+    <script>
+    (function () {
+        const DIMENSIONI = { tablet: { w: 820, h: 1180, etichetta: 'Tablet' }, mobile: { w: 390, h: 844, etichetta: 'Cellulare' } };
+        const inFrame = document.documentElement.classList.contains('in-preview-frame');
+
+        // Dentro l'anteprima: accetta il cambio tema inviato dalla pagina esterna
+        if (inFrame) {
+            window.addEventListener('message', function (e) {
+                if (e.source !== window.parent || !e.data || (e.data.spTheme !== 'dark' && e.data.spTheme !== 'light')) return;
+                document.documentElement.setAttribute('data-theme', e.data.spTheme);
+                const scuro = e.data.spTheme === 'dark';
+                const ic = document.getElementById('themeIcon'), lb = document.getElementById('themeLabel'), bt = document.getElementById('themeToggle');
+                if (ic) ic.innerHTML = scuro ? '&#9728;' : '&#9790;';
+                if (lb) lb.textContent = scuro ? 'Chiaro' : 'Scuro';
+                if (bt) { bt.setAttribute('title', scuro ? 'Passa a layout chiaro' : 'Passa a layout scuro'); bt.setAttribute('aria-pressed', scuro ? 'true' : 'false'); }
+            });
+            return;
+        }
+
+        const botoni = Array.from(document.querySelectorAll('.view-switch-btn'));
+        const header = document.querySelector('.site-header');
+        if (!botoni.length || !header) return;
+        let overlay = null, frame = null, corrente = null;
+
+        function temaAttuale() {
+            return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        }
+
+        window.spInviaTemaAnteprima = function (tema) {
+            if (frame && frame.contentWindow) frame.contentWindow.postMessage({ spTheme: tema }, '*');
+        };
+
+        function adattaCornice() {
+            if (!overlay) return;
+            const top = header.offsetHeight;
+            overlay.style.top = top + 'px';
+            const d = DIMENSIONI[corrente];
+            const dispH = window.innerHeight - top - 32;
+            const dispW = window.innerWidth - 32;
+            const h = Math.max(320, Math.min(d.h, dispH));
+            const w = Math.min(d.w, dispW);
+            frame.style.width = w + 'px';
+            frame.style.height = h + 'px';
+        }
+
+        function chiudi() {
+            if (overlay) { overlay.remove(); overlay = null; frame = null; }
+            corrente = null;
+            document.body.classList.remove('preview-attiva');
+            botoni.forEach(function (b) {
+                const att = b.getAttribute('data-view') === 'desktop';
+                b.classList.toggle('active', att);
+                b.setAttribute('aria-pressed', att ? 'true' : 'false');
+            });
+            try { sessionStorage.removeItem('sp-view'); } catch (e) {}
+        }
+
+        function apri(modo) {
+            if (!DIMENSIONI[modo]) return;
+            if (!overlay) {
+                overlay = document.createElement('div');
+                overlay.className = 'preview-overlay';
+                overlay.innerHTML = '<div class="preview-etichetta"></div><iframe class="preview-frame" title="Anteprima del sito"></iframe>';
+                document.body.appendChild(overlay);
+                frame = overlay.querySelector('iframe');
+                frame.addEventListener('load', function () { window.spInviaTemaAnteprima(temaAttuale()); });
+                frame.src = window.location.href;
+            }
+            corrente = modo;
+            overlay.querySelector('.preview-etichetta').textContent = DIMENSIONI[modo].etichetta + ' \u2022 ' + DIMENSIONI[modo].w + ' px \u2022 premi il pulsante desktop (o Esc) per tornare alla versione completa';
+            document.body.classList.add('preview-attiva');
+            botoni.forEach(function (b) {
+                const att = b.getAttribute('data-view') === modo;
+                b.classList.toggle('active', att);
+                b.setAttribute('aria-pressed', att ? 'true' : 'false');
+            });
+            try { sessionStorage.setItem('sp-view', modo); } catch (e) {}
+            adattaCornice();
+        }
+
+        botoni.forEach(function (b) {
+            b.addEventListener('click', function () {
+                const modo = b.getAttribute('data-view');
+                if (modo === 'desktop' || corrente === modo) chiudi(); else apri(modo);
+            });
+        });
+        window.addEventListener('resize', adattaCornice);
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay && !document.getElementById('lightbox').classList.contains('open')) chiudi(); });
+
+        // Se si cambia pagina dal menu principale, l'anteprima resta attiva
+        try {
+            const salvato = sessionStorage.getItem('sp-view');
+            if (salvato && window.matchMedia('(min-width: 1000px)').matches) apri(salvato);
+        } catch (e) {}
+    })();
+    </script>
+</body>
+</html>

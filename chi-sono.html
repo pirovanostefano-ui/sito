@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Chi Sono - Stefano Pirovano</title>
+    <script>
+        (function() {
+            try {
+                if (window.self !== window.top) document.documentElement.classList.add('in-preview-frame');
+            } catch (e) { document.documentElement.classList.add('in-preview-frame'); }
+            try {
+                if (localStorage.getItem('sp-news') === 'off') document.documentElement.classList.add('news-hidden');
+            } catch (e) {}
+            try {
+                const savedTheme = localStorage.getItem('sp-theme');
+                if (savedTheme === 'dark' || savedTheme === 'light') {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="ambient-glow glow-amber"></div>
+    <div class="ambient-glow glow-sky"></div>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand" aria-label="Stefano Pirovano">
+                <img src="assets/logo.png" alt="Logo Stefano Pirovano" class="brand-logo">
+            </a>
+
+            <div class="header-controls">
+                <nav class="site-nav" id="siteNav">
+                    <a href="index.html#foto-in-viaggio" class="">Foto in Viaggio</a>
+                    <a href="index.html#diari-di-viaggio" class="">Diari di Viaggio</a>
+                    <a href="index.html#fotografia-aeronautica" class="">Fotografia Aeronautica</a>
+                    <a href="index.html#video" class="">Video</a>
+                    <a href="index.html#chi-sono" class="active">Chi Sono</a>
+                </nav>
+
+                
+
+                
+
+                <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Cambia tema chiaro o scuro" title="Passa a layout scuro">
+                    <span class="theme-icon" id="themeIcon" aria-hidden="true">&#9790;</span>
+                    <span class="theme-label" id="themeLabel">Scuro</span>
+                </button>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        
+<h1 class="visually-hidden-title">Chi Sono</h1>
+
+<section class="about-page-card">
+    <div class="about-page-grid">
+        <div class="about-portrait-col">
+            <div class="portrait-frame about-portrait-large">
+                <img src="assets/images/profilo_thumb.webp" alt="Stefano Pirovano" class="portrait-img">
+            </div>
+            <div class="about-contact-box">
+                <span class="pill-tag">Stefano Pirovano</span>
+                <p class="about-role-label">Fotografia di Viaggio, Diari, Aviazione & Video</p>
+                
+                <a href="mailto:pirovano.stefano@gmail.com" class="btn-solid btn-sm">Contattami via Email</a>
+                
+            </div>
+        </div>
+
+        <div class="about-text-col">
+            <h2>La mia storia e il progetto</h2>
+            <p class="about-lead">Mi chiamo Stefano Pirovano. Questo sito nasce come spazio personale in cui raccogliere le mie passioni più grandi: esplorare nuovi luoghi con la macchina fotografica al collo, annotare storie e itinerari nei diari di viaggio, seguire da vicino il mondo dell'aviazione e montare riprese video da terra e in quota.</p>
+            
+            <p class="about-paragraph">La fotografia di viaggio è il filo conduttore di ogni partenza: dalle vette alpine e dai laghi glaciali fino alle scogliere europee, ai grandi spazi degli Stati Uniti e ai paesaggi dell'Asia e dell'Africa, ogni scatto cerca di fermare la luce e l'atmosfera autentica di un momento.</p>
+            
+            <p class="about-paragraph">Accanto agli itinerari di viaggio c'è poi la fotografia aeronautica, dedicata all'aviazione militare, all'elisoccorso e agli elicotteri civili, insieme ai video realizzati lungo i sentieri e durante le manifestazioni aeree.</p>
+            
+
+            <div class="about-pillars-grid">
+                
+                <div class="about-pillar-card">
+                    <h3>Fotografia di Viaggio</h3>
+                    <p>Paesaggi naturali, cammini costieri, borghi storici e metropoli raccontati attraverso gallerie dedicate.</p>
+                </div>
+                
+                <div class="about-pillar-card">
+                    <h3>Diari & Itinerari</h3>
+                    <p>Appunti di percorso, tappe, maree, sentieri e impressioni raccolte lungo la strada.</p>
+                </div>
+                
+                <div class="about-pillar-card">
+                    <h3>Aviazione & Rotori</h3>
+                    <p>Scatti e riprese dedicati a velivoli militari, missioni HEMS in montagna ed elicotteri civili.</p>
+                </div>
+                
+            </div>
+
+                        <div class="social-links-row" aria-label="Riferimenti social e contatti">
+                
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Facebook">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                        <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                    </svg>
+                    <span>Facebook</span>
+                </a>
+                
+                
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    <span>Instagram</span>
+                </a>
+                
+                
+                <a href="https://www.youtube.com/@pagaiatube" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/>
+                    </svg>
+                    <span>YouTube</span>
+                </a>
+                
+                
+                <a href="mailto:pirovano.stefano@gmail.com" class="social-icon-link" aria-label="Email">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="20" height="16" x="2" y="4" rx="2"/>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                    <span>pirovano.stefano@gmail.com</span>
+                </a>
+                
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Stefano Pirovano &mdash; Tutti i diritti riservati.</p>
+            
+            <a href="mailto:pirovano.stefano@gmail.com" class="footer-link">pirovano.stefano@gmail.com</a>
+            
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" onclick="chiudiLightbox(event)">
+        <button class="lightbox-close" onclick="chiudiLightbox(event)" aria-label="Chiudi">&times;</button>
+        <button id="lightboxPrev" class="lightbox-nav lightbox-prev" onclick="navigaLightbox(-1, event)" aria-label="Foto precedente">&lsaquo;</button>
+        <div class="lightbox-inner">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+        <button id="lightboxNext" class="lightbox-nav lightbox-next" onclick="navigaLightbox(1, event)" aria-label="Foto successiva">&rsaquo;</button>
+    </div>
+
+    <script>
+        (function() {
+            const themeBtn = document.getElementById('themeToggle');
+            const themeIcon = document.getElementById('themeIcon');
+            const themeLabel = document.getElementById('themeLabel');
+
+            function aggiornaUITheme(theme) {
+                const isDark = theme === 'dark';
+                if (themeIcon) themeIcon.innerHTML = isDark ? '&#9728;' : '&#9790;';
+                if (themeLabel) themeLabel.textContent = isDark ? 'Chiaro' : 'Scuro';
+                if (themeBtn) {
+                    themeBtn.setAttribute('title', isDark ? 'Passa a layout chiaro' : 'Passa a layout scuro');
+                    themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+                }
+            }
+
+            const currentTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            aggiornaUITheme(currentTheme);
+
+            if (themeBtn) {
+                themeBtn.addEventListener('click', () => {
+                    const nextTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                    document.documentElement.setAttribute('data-theme', nextTheme);
+                    try {
+                        localStorage.setItem('sp-theme', nextTheme);
+                    } catch (e) {}
+                    aggiornaUITheme(nextTheme);
+                    if (window.spInviaTemaAnteprima) window.spInviaTemaAnteprima(nextTheme);
+                });
+            }
+        })();
+
+        (function() {
+            const newsBtn = document.getElementById('newsToggle');
+            if (!newsBtn) return;
+            const root = document.documentElement;
+            function aggiornaUINews() {
+                const visibili = !root.classList.contains('news-hidden');
+                newsBtn.setAttribute('aria-pressed', visibili ? 'true' : 'false');
+                newsBtn.setAttribute('title', visibili ? 'Nascondi le news' : 'Mostra le news');
+            }
+            aggiornaUINews();
+            newsBtn.addEventListener('click', () => {
+                const nascoste = root.classList.toggle('news-hidden');
+                try { localStorage.setItem('sp-news', nascoste ? 'off' : 'on'); } catch (e) {}
+                aggiornaUINews();
+            });
+        })();
+
+        const navToggle = document.getElementById('navToggle');
+        const siteNav = document.getElementById('siteNav');
+        if (navToggle && siteNav) {
+            navToggle.addEventListener('click', () => {
+                const isOpen = siteNav.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', isOpen);
+            });
+            siteNav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    siteNav.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+
+        let galleryItems = [];
+        let currentIndex = -1;
+
+        function raccogliGalleriaCorrente(triggerEl) {
+            if (!triggerEl) return [];
+            const container = triggerEl.closest('.photo-only-grid, .media-grid, .album-block, .journal-stack');
+            const scope = container || document;
+            const cards = Array.from(scope.querySelectorAll('[data-lightbox-full]'));
+            if (cards.length > 0) {
+                return cards.map(el => ({
+                    full: el.getAttribute('data-lightbox-full') || '',
+                    caption: el.getAttribute('data-lightbox-caption') || ''
+                }));
+            }
+            return [];
+        }
+
+        function aggiornaFrecceLightbox() {
+            const prevBtn = document.getElementById('lightboxPrev');
+            const nextBtn = document.getElementById('lightboxNext');
+            const hasMultiple = galleryItems.length > 1 && currentIndex >= 0;
+            if (prevBtn) prevBtn.style.display = hasMultiple ? 'flex' : 'none';
+            if (nextBtn) nextBtn.style.display = hasMultiple ? 'flex' : 'none';
+        }
+
+        function mostraFotoLightbox(idx) {
+            if (!galleryItems.length) return;
+            currentIndex = (idx + galleryItems.length) % galleryItems.length;
+            const item = galleryItems[currentIndex];
+            const lbImg = document.getElementById('lightbox-img');
+            const lbCap = document.getElementById('lightbox-caption');
+            lbImg.src = item.full;
+            lbCap.textContent = item.caption || '';
+            lbCap.style.display = item.caption ? 'block' : 'none';
+            aggiornaFrecceLightbox();
+        }
+
+        function apriLightbox(src, caption, triggerEl) {
+            const items = raccogliGalleriaCorrente(triggerEl);
+            const foundIdx = items.findIndex(it => it.full === src);
+            if (items.length > 0 && foundIdx >= 0) {
+                galleryItems = items;
+                currentIndex = foundIdx;
+                mostraFotoLightbox(currentIndex);
+            } else {
+                galleryItems = [{ full: src, caption: caption || '' }];
+                currentIndex = 0;
+                mostraFotoLightbox(0);
+            }
+            document.getElementById('lightbox').classList.add('open');
+        }
+
+        function navigaLightbox(delta, event) {
+            if (event) event.stopPropagation();
+            if (galleryItems.length <= 1) return;
+            mostraFotoLightbox(currentIndex + delta);
+        }
+
+        function chiudiLightbox(e) {
+            if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+                document.getElementById('lightbox').classList.remove('open');
+                galleryItems = [];
+                currentIndex = -1;
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const lb = document.getElementById('lightbox');
+            if (!lb || !lb.classList.contains('open')) return;
+            if (e.key === 'Escape') {
+                lb.classList.remove('open');
+                galleryItems = [];
+                currentIndex = -1;
+            } else if (e.key === 'ArrowLeft') {
+                navigaLightbox(-1, e);
+            } else if (e.key === 'ArrowRight') {
+                navigaLightbox(1, e);
+            }
+        });
+    </script>
+    
+    <script>
+    (function () {
+        const DIMENSIONI = { tablet: { w: 820, h: 1180, etichetta: 'Tablet' }, mobile: { w: 390, h: 844, etichetta: 'Cellulare' } };
+        const inFrame = document.documentElement.classList.contains('in-preview-frame');
+
+        // Dentro l'anteprima: accetta il cambio tema inviato dalla pagina esterna
+        if (inFrame) {
+            window.addEventListener('message', function (e) {
+                if (e.source !== window.parent || !e.data || (e.data.spTheme !== 'dark' && e.data.spTheme !== 'light')) return;
+                document.documentElement.setAttribute('data-theme', e.data.spTheme);
+                const scuro = e.data.spTheme === 'dark';
+                const ic = document.getElementById('themeIcon'), lb = document.getElementById('themeLabel'), bt = document.getElementById('themeToggle');
+                if (ic) ic.innerHTML = scuro ? '&#9728;' : '&#9790;';
+                if (lb) lb.textContent = scuro ? 'Chiaro' : 'Scuro';
+                if (bt) { bt.setAttribute('title', scuro ? 'Passa a layout chiaro' : 'Passa a layout scuro'); bt.setAttribute('aria-pressed', scuro ? 'true' : 'false'); }
+            });
+            return;
+        }
+
+        const botoni = Array.from(document.querySelectorAll('.view-switch-btn'));
+        const header = document.querySelector('.site-header');
+        if (!botoni.length || !header) return;
+        let overlay = null, frame = null, corrente = null;
+
+        function temaAttuale() {
+            return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        }
+
+        window.spInviaTemaAnteprima = function (tema) {
+            if (frame && frame.contentWindow) frame.contentWindow.postMessage({ spTheme: tema }, '*');
+        };
+
+        function adattaCornice() {
+            if (!overlay) return;
+            const top = header.offsetHeight;
+            overlay.style.top = top + 'px';
+            const d = DIMENSIONI[corrente];
+            const dispH = window.innerHeight - top - 32;
+            const dispW = window.innerWidth - 32;
+            const h = Math.max(320, Math.min(d.h, dispH));
+            const w = Math.min(d.w, dispW);
+            frame.style.width = w + 'px';
+            frame.style.height = h + 'px';
+        }
+
+        function chiudi() {
+            if (overlay) { overlay.remove(); overlay = null; frame = null; }
+            corrente = null;
+            document.body.classList.remove('preview-attiva');
+            botoni.forEach(function (b) {
+                const att = b.getAttribute('data-view') === 'desktop';
+                b.classList.toggle('active', att);
+                b.setAttribute('aria-pressed', att ? 'true' : 'false');
+            });
+            try { sessionStorage.removeItem('sp-view'); } catch (e) {}
+        }
+
+        function apri(modo) {
+            if (!DIMENSIONI[modo]) return;
+            if (!overlay) {
+                overlay = document.createElement('div');
+                overlay.className = 'preview-overlay';
+                overlay.innerHTML = '<div class="preview-etichetta"></div><iframe class="preview-frame" title="Anteprima del sito"></iframe>';
+                document.body.appendChild(overlay);
+                frame = overlay.querySelector('iframe');
+                frame.addEventListener('load', function () { window.spInviaTemaAnteprima(temaAttuale()); });
+                frame.src = window.location.href;
+            }
+            corrente = modo;
+            overlay.querySelector('.preview-etichetta').textContent = DIMENSIONI[modo].etichetta + ' \u2022 ' + DIMENSIONI[modo].w + ' px \u2022 premi il pulsante desktop (o Esc) per tornare alla versione completa';
+            document.body.classList.add('preview-attiva');
+            botoni.forEach(function (b) {
+                const att = b.getAttribute('data-view') === modo;
+                b.classList.toggle('active', att);
+                b.setAttribute('aria-pressed', att ? 'true' : 'false');
+            });
+            try { sessionStorage.setItem('sp-view', modo); } catch (e) {}
+            adattaCornice();
+        }
+
+        botoni.forEach(function (b) {
+            b.addEventListener('click', function () {
+                const modo = b.getAttribute('data-view');
+                if (modo === 'desktop' || corrente === modo) chiudi(); else apri(modo);
+            });
+        });
+        window.addEventListener('resize', adattaCornice);
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay && !document.getElementById('lightbox').classList.contains('open')) chiudi(); });
+
+        // Se si cambia pagina dal menu principale, l'anteprima resta attiva
+        try {
+            const salvato = sessionStorage.getItem('sp-view');
+            if (salvato && window.matchMedia('(min-width: 1000px)').matches) apri(salvato);
+        } catch (e) {}
+    })();
+    </script>
+</body>
+</html>

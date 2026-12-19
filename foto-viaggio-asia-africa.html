@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Asia&Africa - Foto in Viaggio - Stefano Pirovano</title>
+    <script>
+        (function() {
+            try {
+                if (window.self !== window.top) document.documentElement.classList.add('in-preview-frame');
+            } catch (e) { document.documentElement.classList.add('in-preview-frame'); }
+            try {
+                if (localStorage.getItem('sp-news') === 'off') document.documentElement.classList.add('news-hidden');
+            } catch (e) {}
+            try {
+                const savedTheme = localStorage.getItem('sp-theme');
+                if (savedTheme === 'dark' || savedTheme === 'light') {
+                    document.documentElement.setAttribute('data-theme', savedTheme);
+                } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <div class="ambient-glow glow-amber"></div>
+    <div class="ambient-glow glow-sky"></div>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand" aria-label="Stefano Pirovano">
+                <img src="assets/logo.png" alt="Logo Stefano Pirovano" class="brand-logo">
+            </a>
+
+            <div class="header-controls">
+                <nav class="site-nav" id="siteNav">
+                    <a href="index.html#foto-in-viaggio" class="active">Foto in Viaggio</a>
+                    <a href="index.html#diari-di-viaggio" class="">Diari di Viaggio</a>
+                    <a href="index.html#fotografia-aeronautica" class="">Fotografia Aeronautica</a>
+                    <a href="index.html#video" class="">Video</a>
+                    <a href="index.html#chi-sono" class="">Chi Sono</a>
+                </nav>
+
+                
+
+                
+
+                <button type="button" class="theme-toggle-btn" id="themeToggle" aria-label="Cambia tema chiaro o scuro" title="Passa a layout scuro">
+                    <span class="theme-icon" id="themeIcon" aria-hidden="true">&#9790;</span>
+                    <span class="theme-label" id="themeLabel">Scuro</span>
+                </button>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        
+<div class="page-head">
+    <div class="area-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="foto-viaggio.html">Foto in Viaggio</a>
+        <span>/</span>
+        <span>Asia&Africa</span>
+    </div>
+    <span class="section-tag">01 &bull; Foto in Viaggio</span>
+    <h1>Asia&Africa</h1>
+    <p class="page-sub">Seleziona un viaggio per aprire la pagina dedicata con la relativa galleria di foto.</p>
+</div>
+
+<div class="trips-ten-grid">
+    
+    <a href="viaggio-asia-africa-dubai.html" class="trip-selector-box">
+        <div class="trip-box-thumb">
+            <img src="assets/images/001_Viaggi_Africa-Asia_DUBAI_Dubai_01_01_thumb.webp" alt="Dubai" loading="lazy">
+            <span class="photo-count-badge">113 foto</span>
+        </div>
+        <div class="trip-box-body">
+            <h3>Dubai</h3>
+            <p class="trip-box-place">Dubai, negli Emirati Arabi: grattacieli da record come il Burj Khalifa, il Marina, la Palm Jumeirah, il Burj Al Arab, e il contrasto con il deserto e i quartieri storici. Una città futuristica in continua crescita.</p>
+        </div>
+    </a>
+    
+    <a href="viaggio-asia-africa-mar-rosso.html" class="trip-selector-box">
+        <div class="trip-box-thumb">
+            <img src="assets/images/001_Viaggi_Africa-Asia_MAR ROSSO_Marrosso_001_thumb.webp" alt="Mar Rosso" loading="lazy">
+            <span class="photo-count-badge">57 foto</span>
+        </div>
+        <div class="trip-box-body">
+            <h3>Mar Rosso</h3>
+            <p class="trip-box-place">Il Mar Rosso, sulle coste egiziane: acque trasparenti, barriere coralline ricche di pesci colorati, sole e deserto che si tuffa nel mare. Una destinazione amata per snorkeling e immersioni.</p>
+        </div>
+    </a>
+    
+    <a href="viaggio-asia-africa-mauritius.html" class="trip-selector-box">
+        <div class="trip-box-thumb">
+            <img src="assets/images/001_Viaggi_Africa-Asia_MAURITIUS_Mauritius_001_thumb.webp" alt="Mauritius" loading="lazy">
+            <span class="photo-count-badge">78 foto</span>
+        </div>
+        <div class="trip-box-body">
+            <h3>Mauritius</h3>
+            <p class="trip-box-place">Mauritius, l'isola tropicale dell'Oceano Indiano: lagune turchesi, spiagge bianche, montagne coperte di verde, cascate e paesaggi vulcanici, come le Terre dei sette colori di Chamarel e il Morne.</p>
+        </div>
+    </a>
+    
+</div>
+<nav class="area-switch-bar area-switch-bottom" aria-label="Aree Foto in Viaggio">
+    <a href="foto-viaggio-italia.html" class="area-chip ">Italia (17 viaggi)</a>
+    <a href="foto-viaggio-europa.html" class="area-chip ">Europa (25 viaggi)</a>
+    <a href="foto-viaggio-stati-uniti.html" class="area-chip ">Stati Uniti (37 viaggi)</a>
+    <a href="foto-viaggio-asia-africa.html" class="area-chip active">Asia&amp;Africa (3 viaggi)</a>
+</nav>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Stefano Pirovano &mdash; Tutti i diritti riservati.</p>
+            
+            <a href="mailto:pirovano.stefano@gmail.com" class="footer-link">pirovano.stefano@gmail.com</a>
+            
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" onclick="chiudiLightbox(event)">
+        <button class="lightbox-close" onclick="chiudiLightbox(event)" aria-label="Chiudi">&times;</button>
+        <button id="lightboxPrev" class="lightbox-nav lightbox-prev" onclick="navigaLightbox(-1, event)" aria-label="Foto precedente">&lsaquo;</button>
+        <div class="lightbox-inner">
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+        <button id="lightboxNext" class="lightbox-nav lightbox-next" onclick="navigaLightbox(1, event)" aria-label="Foto successiva">&rsaquo;</button>
+    </div>
+
+    <script>
+        (function() {
+            const themeBtn = document.getElementById('themeToggle');
+            const themeIcon = document.getElementById('themeIcon');
+            const themeLabel = document.getElementById('themeLabel');
+
+            function aggiornaUITheme(theme) {
+                const isDark = theme === 'dark';
+                if (themeIcon) themeIcon.innerHTML = isDark ? '&#9728;' : '&#9790;';
+                if (themeLabel) themeLabel.textContent = isDark ? 'Chiaro' : 'Scuro';
+                if (themeBtn) {
+                    themeBtn.setAttribute('title', isDark ? 'Passa a layout chiaro' : 'Passa a layout scuro');
+                    themeBtn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+                }
+            }
+
+            const currentTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+            aggiornaUITheme(currentTheme);
+
+            if (themeBtn) {
+                themeBtn.addEventListener('click', () => {
+                    const nextTheme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                    document.documentElement.setAttribute('data-theme', nextTheme);
+                    try {
+                        localStorage.setItem('sp-theme', nextTheme);
+                    } catch (e) {}
+                    aggiornaUITheme(nextTheme);
+                    if (window.spInviaTemaAnteprima) window.spInviaTemaAnteprima(nextTheme);
+                });
+            }
+        })();
+
+        (function() {
+            const newsBtn = document.getElementById('newsToggle');
+            if (!newsBtn) return;
+            const root = document.documentElement;
+            function aggiornaUINews() {
+                const visibili = !root.classList.contains('news-hidden');
+                newsBtn.setAttribute('aria-pressed', visibili ? 'true' : 'false');
+                newsBtn.setAttribute('title', visibili ? 'Nascondi le news' : 'Mostra le news');
+            }
+            aggiornaUINews();
+            newsBtn.addEventListener('click', () => {
+                const nascoste = root.classList.toggle('news-hidden');
+                try { localStorage.setItem('sp-news', nascoste ? 'off' : 'on'); } catch (e) {}
+                aggiornaUINews();
+            });
+        })();
+
+        const navToggle = document.getElementById('navToggle');
+        const siteNav = document.getElementById('siteNav');
+        if (navToggle && siteNav) {
+            navToggle.addEventListener('click', () => {
+                const isOpen = siteNav.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', isOpen);
+            });
+            siteNav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    siteNav.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+
+        let galleryItems = [];
+        let currentIndex = -1;
+
+        function raccogliGalleriaCorrente(triggerEl) {
+            if (!triggerEl) return [];
+            const container = triggerEl.closest('.photo-only-grid, .media-grid, .album-block, .journal-stack');
+            const scope = container || document;
+            const cards = Array.from(scope.querySelectorAll('[data-lightbox-full]'));
+            if (cards.length > 0) {
+                return cards.map(el => ({
+                    full: el.getAttribute('data-lightbox-full') || '',
+                    caption: el.getAttribute('data-lightbox-caption') || ''
+                }));
+            }
+            return [];
+        }
+
+        function aggiornaFrecceLightbox() {
+            const prevBtn = document.getElementById('lightboxPrev');
+            const nextBtn = document.getElementById('lightboxNext');
+            const hasMultiple = galleryItems.length > 1 && currentIndex >= 0;
+            if (prevBtn) prevBtn.style.display = hasMultiple ? 'flex' : 'none';
+            if (nextBtn) nextBtn.style.display = hasMultiple ? 'flex' : 'none';
+        }
+
+        function mostraFotoLightbox(idx) {
+            if (!galleryItems.length) return;
+            currentIndex = (idx + galleryItems.length) % galleryItems.length;
+            const item = galleryItems[currentIndex];
+            const lbImg = document.getElementById('lightbox-img');
+            const lbCap = document.getElementById('lightbox-caption');
+            lbImg.src = item.full;
+            lbCap.textContent = item.caption || '';
+            lbCap.style.display = item.caption ? 'block' : 'none';
+            aggiornaFrecceLightbox();
+        }
+
+        function apriLightbox(src, caption, triggerEl) {
+            const items = raccogliGalleriaCorrente(triggerEl);
+            const foundIdx = items.findIndex(it => it.full === src);
+            if (items.length > 0 && foundIdx >= 0) {
+                galleryItems = items;
+                currentIndex = foundIdx;
+                mostraFotoLightbox(currentIndex);
+            } else {
+                galleryItems = [{ full: src, caption: caption || '' }];
+                currentIndex = 0;
+                mostraFotoLightbox(0);
+            }
+            document.getElementById('lightbox').classList.add('open');
+        }
+
+        function navigaLightbox(delta, event) {
+            if (event) event.stopPropagation();
+            if (galleryItems.length <= 1) return;
+            mostraFotoLightbox(currentIndex + delta);
+        }
+
+        function chiudiLightbox(e) {
+            if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+                document.getElementById('lightbox').classList.remove('open');
+                galleryItems = [];
+                currentIndex = -1;
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            const lb = document.getElementById('lightbox');
+            if (!lb || !lb.classList.contains('open')) return;
+            if (e.key === 'Escape') {
+                lb.classList.remove('open');
+                galleryItems = [];
+                currentIndex = -1;
+            } else if (e.key === 'ArrowLeft') {
+                navigaLightbox(-1, e);
+            } else if (e.key === 'ArrowRight') {
+                navigaLightbox(1, e);
+            }
+        });
+    </script>
+    
+    <script>
+    (function () {
+        const DIMENSIONI = { tablet: { w: 820, h: 1180, etichetta: 'Tablet' }, mobile: { w: 390, h: 844, etichetta: 'Cellulare' } };
+        const inFrame = document.documentElement.classList.contains('in-preview-frame');
+
+        // Dentro l'anteprima: accetta il cambio tema inviato dalla pagina esterna
+        if (inFrame) {
+            window.addEventListener('message', function (e) {
+                if (e.source !== window.parent || !e.data || (e.data.spTheme !== 'dark' && e.data.spTheme !== 'light')) return;
+                document.documentElement.setAttribute('data-theme', e.data.spTheme);
+                const scuro = e.data.spTheme === 'dark';
+                const ic = document.getElementById('themeIcon'), lb = document.getElementById('themeLabel'), bt = document.getElementById('themeToggle');
+                if (ic) ic.innerHTML = scuro ? '&#9728;' : '&#9790;';
+                if (lb) lb.textContent = scuro ? 'Chiaro' : 'Scuro';
+                if (bt) { bt.setAttribute('title', scuro ? 'Passa a layout chiaro' : 'Passa a layout scuro'); bt.setAttribute('aria-pressed', scuro ? 'true' : 'false'); }
+            });
+            return;
+        }
+
+        const botoni = Array.from(document.querySelectorAll('.view-switch-btn'));
+        const header = document.querySelector('.site-header');
+        if (!botoni.length || !header) return;
+        let overlay = null, frame = null, corrente = null;
+
+        function temaAttuale() {
+            return document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+        }
+
+        window.spInviaTemaAnteprima = function (tema) {
+            if (frame && frame.contentWindow) frame.contentWindow.postMessage({ spTheme: tema }, '*');
+        };
+
+        function adattaCornice() {
+            if (!overlay) return;
+            const top = header.offsetHeight;
+            overlay.style.top = top + 'px';
+            const d = DIMENSIONI[corrente];
+            const dispH = window.innerHeight - top - 32;
+            const dispW = window.innerWidth - 32;
+            const h = Math.max(320, Math.min(d.h, dispH));
+            const w = Math.min(d.w, dispW);
+            frame.style.width = w + 'px';
+            frame.style.height = h + 'px';
+        }
+
+        function chiudi() {
+            if (overlay) { overlay.remove(); overlay = null; frame = null; }
+            corrente = null;
+            document.body.classList.remove('preview-attiva');
+            botoni.forEach(function (b) {
+                const att = b.getAttribute('data-view') === 'desktop';
+                b.classList.toggle('active', att);
+                b.setAttribute('aria-pressed', att ? 'true' : 'false');
+            });
+            try { sessionStorage.removeItem('sp-view'); } catch (e) {}
+        }
+
+        function apri(modo) {
+            if (!DIMENSIONI[modo]) return;
+            if (!overlay) {
+                overlay = document.createElement('div');
+                overlay.className = 'preview-overlay';
+                overlay.innerHTML = '<div class="preview-etichetta"></div><iframe class="preview-frame" title="Anteprima del sito"></iframe>';
+                document.body.appendChild(overlay);
+                frame = overlay.querySelector('iframe');
+                frame.addEventListener('load', function () { window.spInviaTemaAnteprima(temaAttuale()); });
+                frame.src = window.location.href;
+            }
+            corrente = modo;
+            overlay.querySelector('.preview-etichetta').textContent = DIMENSIONI[modo].etichetta + ' \u2022 ' + DIMENSIONI[modo].w + ' px \u2022 premi il pulsante desktop (o Esc) per tornare alla versione completa';
+            document.body.classList.add('preview-attiva');
+            botoni.forEach(function (b) {
+                const att = b.getAttribute('data-view') === modo;
+                b.classList.toggle('active', att);
+                b.setAttribute('aria-pressed', att ? 'true' : 'false');
+            });
+            try { sessionStorage.setItem('sp-view', modo); } catch (e) {}
+            adattaCornice();
+        }
+
+        botoni.forEach(function (b) {
+            b.addEventListener('click', function () {
+                const modo = b.getAttribute('data-view');
+                if (modo === 'desktop' || corrente === modo) chiudi(); else apri(modo);
+            });
+        });
+        window.addEventListener('resize', adattaCornice);
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay && !document.getElementById('lightbox').classList.contains('open')) chiudi(); });
+
+        // Se si cambia pagina dal menu principale, l'anteprima resta attiva
+        try {
+            const salvato = sessionStorage.getItem('sp-view');
+            if (salvato && window.matchMedia('(min-width: 1000px)').matches) apri(salvato);
+        } catch (e) {}
+    })();
+    </script>
+</body>
+</html>
